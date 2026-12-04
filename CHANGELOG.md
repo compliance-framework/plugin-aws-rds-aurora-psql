@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.3.6](https://github.com/compliance-framework/plugin-aws-rds-aurora-psql/compare/v0.3.5...v0.3.6) (2026-12-04)
+
+
+### Bug Fixes
+
+* **deps:** update aws-sdk-go-v2 monorepo ([#53](https://github.com/compliance-framework/plugin-aws-rds-aurora-psql/issues/53)) ([7df32a5](https://github.com/compliance-framework/plugin-aws-rds-aurora-psql/commit/7df32a59bc592f29166cef76d01499e97b98c7ec))
+
 ## [0.3.5](https://github.com/compliance-framework/plugin-aws-rds-aurora-psql/compare/v0.3.4...v0.3.5) (2026-12-02)
 
 
