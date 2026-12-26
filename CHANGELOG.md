@@ -1,5 +1,19 @@
 # Changelog
 
+## [0.3.6](https://github.com/compliance-framework/plugin-aws-rds-aurora-psql/compare/v0.3.5...v0.3.6) (2026-12-26)
+
+
+### Bug Fixes
+
+* **deps:** bump agent to v0.10.0 ([#60](https://github.com/compliance-framework/plugin-aws-rds-aurora-psql/issues/60)) ([dbd6a7e](https://github.com/compliance-framework/plugin-aws-rds-aurora-psql/commit/dbd6a7e1a276cd40851458251e3f3b0c1184ec89))
+* **deps:** update aws-sdk-go-v2 monorepo ([#53](https://github.com/compliance-framework/plugin-aws-rds-aurora-psql/issues/53)) ([7df32a5](https://github.com/compliance-framework/plugin-aws-rds-aurora-psql/commit/7df32a59bc592f29166cef76d01499e97b98c7ec))
+* **deps:** update aws-sdk-go-v2 monorepo ([#56](https://github.com/compliance-framework/plugin-aws-rds-aurora-psql/issues/56)) ([61b34e3](https://github.com/compliance-framework/plugin-aws-rds-aurora-psql/commit/61b34e35e96e2635a7bd4e3d60793b14224b8d72))
+* **deps:** update aws-sdk-go-v2 monorepo ([#58](https://github.com/compliance-framework/plugin-aws-rds-aurora-psql/issues/58)) ([17befd7](https://github.com/compliance-framework/plugin-aws-rds-aurora-psql/commit/17befd74bcae85b3a032d66d8d28910edd546e4c))
+* **deps:** update aws-sdk-go-v2 monorepo ([#59](https://github.com/compliance-framework/plugin-aws-rds-aurora-psql/issues/59)) ([26db450](https://github.com/compliance-framework/plugin-aws-rds-aurora-psql/commit/26db450c12b0c483d00a76d0a0fbd5c967d8e650))
+* **deps:** update aws-sdk-go-v2 monorepo ([#61](https://github.com/compliance-framework/plugin-aws-rds-aurora-psql/issues/61)) ([9c4c87e](https://github.com/compliance-framework/plugin-aws-rds-aurora-psql/commit/9c4c87eb2ced76962f7e824562129fef51c7dca4))
+* **deps:** update aws-sdk-go-v2 monorepo ([#62](https://github.com/compliance-framework/plugin-aws-rds-aurora-psql/issues/62)) ([6fcc13c](https://github.com/compliance-framework/plugin-aws-rds-aurora-psql/commit/6fcc13cc06564e8e2eb53bbe31cb5dda4abed5c2))
+* **deps:** update security fixes (gomod) [security] ([#57](https://github.com/compliance-framework/plugin-aws-rds-aurora-psql/issues/57)) ([f87908f](https://github.com/compliance-framework/plugin-aws-rds-aurora-psql/commit/f87908f7d254e03740bb740efee9b591cea53725))
+
 ## [0.3.5](https://github.com/compliance-framework/plugin-aws-rds-aurora-psql/compare/v0.3.4...v0.3.5) (2026-12-02)
 
 
